@@ -1,0 +1,43 @@
+# Build Folders
+bin/
+obj/
+publish/
+
+# Visual Studio
+.vs/
+.vscode/
+*.user
+*.suo
+*.userosscache
+*.sln.docstates
+
+# Rider
+.idea/
+
+# NuGet
+*.nupkg
+packages/
+project.lock.json
+project.fragment.lock.json
+artifacts/
+
+# Logs and DB
+*.log
+*.sql
+*.sqlite
+
+# OS files
+Thumbs.db
+ehthumbs.db
+.DS_Store
+
+# JetBrains Rider caches
+.idea/
+*.sln.iml
+
+# dotnet local settings
+**/Properties/launchSettings.json
+
+# Resharper
+_ReSharper*/
+*.ReSharper*/
